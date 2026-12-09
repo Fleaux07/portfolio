@@ -5,7 +5,7 @@ import articles from "../../data/veille.json";
 interface VeilleArticle {
   id: string;
   title: string;
-  url: string;
+  url?: string;
   source?: string;
   category?: string;
   date?: string;
@@ -13,6 +13,16 @@ interface VeilleArticle {
 }
 
 const sorted = [...(articles as VeilleArticle[])].sort((a, b) => (a.date ?? "") < (b.date ?? "") ? 1 : -1);
+
+// "2026-04" → "Avril 2026", "2026-04-15" → "15 avril 2026"
+function formatDate(date?: string) {
+  if (!date) return "";
+  const [y, m, d] = date.split("-").map(Number);
+  if (!y || !m) return date;
+  const opts: Intl.DateTimeFormatOptions = d ? { day: "numeric", month: "long", year: "numeric" } : { month: "long", year: "numeric" };
+  const label = new Date(Date.UTC(y, m - 1, d || 1)).toLocaleDateString("fr-FR", { ...opts, timeZone: "UTC" });
+  return label.charAt(0).toUpperCase() + label.slice(1);
+}
 ---
 
 <Layout title="Veille" description="Veille technologique de Romain Boucourt.">
@@ -30,18 +40,26 @@ const sorted = [...(articles as VeilleArticle[])].sort((a, b) => (a.date ?? "") 
           </div>
         ) : (
           <div class="card-grid">
-            {sorted.map((article) => (
-              <a href={article.url} target="_blank" rel="noopener noreferrer" class="link-card">
-                {article.category && <span class="tag" style="margin-bottom: 12px; display: inline-block;">{article.category}</span>}
-                <h3>{article.title}</h3>
-                <span class="card-date">
-                  {article.source ? `${article.source} — ` : ""}
-                  {article.date}
-                </span>
-                {article.summary && <span class="card-summary">{article.summary}</span>}
-                <span class="card-cta">Lire l'article →</span>
-              </a>
-            ))}
+            {sorted.map((article) => {
+              const Tag = article.url ? "a" : "div";
+              return (
+                <Tag
+                  href={article.url}
+                  target={article.url ? "_blank" : undefined}
+                  rel={article.url ? "noopener noreferrer" : undefined}
+                  class="link-card"
+                >
+                  {article.category && <span class="tag" style="margin-bottom: 12px; display: inline-block;">{article.category}</span>}
+                  <h3>{article.title}</h3>
+                  <span class="card-date">
+                    {article.source ? `${article.source} — ` : ""}
+                    {formatDate(article.date)}
+                  </span>
+                  {article.summary && <span class="card-summary">{article.summary}</span>}
+                  {article.url && <span class="card-cta">Lire l'article →</span>}
+                </Tag>
+              );
+            })}
           </div>
         )
       }

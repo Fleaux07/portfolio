@@ -1,1 +1,44 @@
-[]
+[
+  {
+    "id": "wix-2026-08-ransomware-aur0ra",
+    "title": "Ransomware AUR0RA et agents IA",
+    "category": "Cybersécurité",
+    "date": "2026-08",
+    "summary": "Le ransomware AUR0RA a réussi à compromettre l'agent IA de Cursor pour pirater sept entreprises, soulignant les nouveaux risques liés à l'automatisation par IA."
+  },
+  {
+    "id": "wix-2026-08-supply-chain-rust",
+    "title": "Attaque supply chain sur Rust",
+    "category": "Cybersécurité",
+    "date": "2026-08",
+    "summary": "Une faille importante a été révélée concernant des crates Rust téléchargées plus de 245 millions de fois, illustrant les dangers des attaques sur la chaîne d'approvisionnement logicielle."
+  },
+  {
+    "id": "wix-2026-05-cyber-resilience-act",
+    "title": "Cyber Resilience Act",
+    "category": "Cybersécurité",
+    "date": "2026-05",
+    "summary": "Les DSI sont appelés à se préparer aux exigences strictes du Cyber Resilience Act, qui rend désormais indispensables la gestion des SBOM (Software Bill of Materials) et l'auditabilité."
+  },
+  {
+    "id": "wix-2026-05-vibe-coding",
+    "title": "Risques du « vibe coding »",
+    "category": "Cybersécurité",
+    "date": "2026-05",
+    "summary": "Le développement logiciel via des plateformes de « vibe coding » (ex : Lovable, Replit, Base44) a été identifié comme une nouvelle brèche potentielle pour la cybersécurité des entreprises."
+  },
+  {
+    "id": "wix-2026-04-guide-ecoconception",
+    "title": "Guide cybersécurité et écoconception",
+    "category": "Cybersécurité",
+    "date": "2026-04",
+    "summary": "Cyber4Tomorrow et le Campus Cyber ont publié le premier guide visant à concilier cybersécurité et écoconception dans le développement de services numériques."
+  },
+  {
+    "id": "wix-2026-04-gpt-5-4-cyber",
+    "title": "Déploiement de GPT-5.4-Cyber par OpenAI",
+    "category": "Cybersécurité",
+    "date": "2026-04",
+    "summary": "OpenAI a lancé GPT-5.4-Cyber, un modèle conçu pour protéger les logiciels critiques à grande échelle, suivant ainsi l'exemple d'Anthropic."
+  }
+]
