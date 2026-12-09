@@ -1,5 +1,77 @@
 [
   {
+    "id": "2026-12-devgating-pypi",
+    "title": "« DevGating » : 8 paquets PyPI malveillants",
+    "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+    "source": "The Hacker News",
+    "category": "Cybersécurité",
+    "date": "2026-12",
+    "summary": "Une campagne répartit son code malveillant entre plusieurs paquets PyPI et utilise les dépendances installées chez la victime comme clé de déchiffrement, ce qui la rend invisible aux scanners classiques."
+  },
+  {
+    "id": "2026-12-github-actions-secrets",
+    "title": "Vol de secrets GitHub Actions à grande échelle",
+    "url": "https://mallory.ai/stories/01a2371d-0a4f-76d7-8a72-399959a12b72",
+    "source": "Mallory",
+    "category": "Cybersécurité",
+    "date": "2026-12",
+    "summary": "Des attaquants utilisent des tokens GitHub volés pour pousser un voleur d'identifiants dans des milliers de dépôts et exploitent des failles de workflows CI/CD, compromettant notamment la pipeline d'Ultralytics."
+  },
+  {
+    "id": "2026-11-microsoft-agent-framework-pypi",
+    "title": "Versions piégées de Microsoft Agent Framework sur PyPI",
+    "url": "https://dev.to/threataft_dev/security-week-in-review-exploits-supply-chain-attacks-ai-risks-nov-23-29-2026-o15",
+    "source": "DEV Community",
+    "category": "Cybersécurité",
+    "date": "2026-11",
+    "summary": "Deux versions malveillantes de cette bibliothèque d'agents IA (environ 200 000 téléchargements par mois) ont été publiées sur PyPI et volaient les identifiants cloud des développeurs."
+  },
+  {
+    "id": "2026-11-polinrider",
+    "title": "Campagne PolinRider sur GitHub",
+    "url": "https://www.agentbeam.com/blog/november-2026-attacks-timeline",
+    "source": "AgentBeam",
+    "category": "Cybersécurité",
+    "date": "2026-11",
+    "summary": "Plus de 7 600 dépôts GitHub ont été compromis avec des scripts Python malveillants déguisés en exercices de recrutement pour développeurs .NET, une campagne attribuée à la Corée du Nord."
+  },
+  {
+    "id": "2026-10-php2shell",
+    "title": "« PHP2Shell » : deux failles critiques dans PHP",
+    "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/2026-10-22-deux-failles-critiques-dans-php-les-entreprises-sous-pression",
+    "source": "Le Monde Informatique",
+    "category": "Cybersécurité",
+    "date": "2026-10",
+    "summary": "Le CERT-FR a alerté sur deux failles PHP permettant une exécution de code à distance sans authentification (CVSS 9,2). Les versions 8.1 et antérieures, hors support, ne sont pas corrigées."
+  },
+  {
+    "id": "2026-10-npm-trusted-publishing",
+    "title": "Faille dans le Trusted Publishing de npm",
+    "url": "https://www.helpnetsecurity.com/2026/10/13/slugfest-npm-trusted-publishing-flaw/",
+    "source": "Help Net Security",
+    "category": "Cybersécurité",
+    "date": "2026-10",
+    "summary": "Plus de 1 500 paquets npm pouvaient être détournés en réenregistrant des noms de dépôts GitHub abandonnés liés à leur configuration de publication."
+  },
+  {
+    "id": "2026-09-crowdsec-code-source",
+    "title": "Vol du code source de CrowdSec",
+    "url": "https://www.xmco.fr/publications/0-day-peoplesoft-fbi-pirate-rds-du-19-au-25-septembre-2026",
+    "source": "XMCO",
+    "category": "Cybersécurité",
+    "date": "2026-09",
+    "summary": "Environ 300 dépôts GitHub de CrowdSec, dont 170 privés, ont été exfiltrés grâce à une clé volée lors de la compromission du composant open source TanStack."
+  },
+  {
+    "id": "2026-09-rust-mainteneurs",
+    "title": "Les mainteneurs Rust ciblés par ingénierie sociale",
+    "url": "https://urgencecyber-regionsud.fr/cyberactu-du-29-09-2026/",
+    "source": "Urgence Cyber CSIRT Sud",
+    "category": "Cybersécurité",
+    "date": "2026-09",
+    "summary": "Le projet Rust alerte sur de fausses offres d'emploi et de faux appels vidéo visant à faire installer des malwares aux mainteneurs de bibliothèques populaires."
+  },
+  {
     "id": "wix-2026-08-ransomware-aur0ra",
     "title": "Ransomware AUR0RA et agents IA",
     "category": "Cybersécurité",

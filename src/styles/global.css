@@ -759,7 +759,8 @@ ul {
   max-width: 760px;
 }
 
-.stage-figure img {
+.stage-figure img,
+.stage-figure video {
   display: block;
   width: 100%;
   border-radius: var(--radius);

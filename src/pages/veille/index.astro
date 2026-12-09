@@ -12,7 +12,7 @@ interface VeilleArticle {
   summary?: string;
 }
 
-const sorted = [...(articles as VeilleArticle[])].sort((a, b) => (a.date ?? "") < (b.date ?? "") ? 1 : -1);
+const sorted = [...(articles as VeilleArticle[])].sort((a, b) => (b.date ?? "").localeCompare(a.date ?? ""));
 
 // "2026-04" → "Avril 2026", "2026-04-15" → "15 avril 2026"
 function formatDate(date?: string) {

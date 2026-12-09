@@ -1,0 +1,77 @@
+---
+import Layout from "../../../layouts/Layout.astro";
+import { withBase } from "../../../lib/url";
+
+const FEATURES = [
+  {
+    title: "Escalade",
+    video: "/videos/realisations/jeu-video/escalade.mp4",
+    caption: "Le personnage escalade un mur pour atteindre le niveau supérieur.",
+  },
+  {
+    title: "Corde",
+    video: "/videos/realisations/jeu-video/corde.mp4",
+    caption: "Système de corde : le personnage progresse sur le parcours grâce à la corde.",
+  },
+  {
+    title: "Escalade et saut",
+    video: "/videos/realisations/jeu-video/escalade-et-saut.mp4",
+    caption: "Enchaînement d'une escalade et d'un saut entre deux plateformes.",
+  },
+];
+---
+
+<Layout title="Jeu vidéo" description="Projet de jeu vidéo 3D développé en C# : escalade, corde et saut.">
+  <section class="section">
+    <div class="container">
+      <a href={withBase("/realisations")} class="breadcrumb">← Retour aux réalisations</a>
+      <div class="page-header">
+        <span class="section-label mono">Réalisation</span>
+        <h2>Jeu vidéo</h2>
+      </div>
+
+      <div class="prose">
+        <p>
+          Projet de jeu vidéo en 3D, développé en <strong>C#</strong>. Le joueur doit franchir un parcours
+          d'obstacles en utilisant les différentes mécaniques de déplacement du personnage. Voici les principales
+          fonctionnalités implémentées.
+        </p>
+      </div>
+
+      <div class="tag-list" style="margin-bottom: 32px;">
+        <span class="tag">C#</span>
+      </div>
+
+      {
+        FEATURES.map((feature) => (
+          <>
+            <h3 class="mono" style="color: var(--text-primary); margin: 40px 0 16px;">{feature.title}</h3>
+            <figure class="stage-figure">
+              <video src={withBase(feature.video)} autoplay muted loop playsinline controls preload="metadata" />
+              <figcaption>{feature.caption}</figcaption>
+            </figure>
+          </>
+        ))
+      }
+
+      <h3 class="mono" style="color: var(--text-primary); margin: 40px 0 16px;">Compétences</h3>
+
+      <div class="info-card-grid">
+        <div class="info-card">
+          <div class="tag-list" style="margin-bottom: 12px;">
+            <span class="tag">B1.4</span>
+          </div>
+          <p>
+            Ce projet valide la compétence <strong>B1.4</strong> : j'ai travaillé en mode projet, en organisant et
+            en suivant les tâches de l'équipe sur Notion.
+          </p>
+        </div>
+      </div>
+
+      <figure class="stage-figure">
+        <img src={withBase("/images/realisations/jeu-video/organisation-projet.png")} alt="Suivi des tâches du projet sur Notion" loading="lazy" />
+        <figcaption>Suivi des tâches du projet sur Notion : état, personne assignée, priorité et type de tâche.</figcaption>
+      </figure>
+    </div>
+  </section>
+</Layout>
