@@ -1,6 +1,7 @@
 ---
 import Layout from "../../layouts/Layout.astro";
 import { REALISATIONS } from "../../data/realisations";
+import { withBase } from "../../lib/url";
 ---
 
 <Layout title="Réalisations" description="Projets personnels et scolaires réalisés par Romain Boucourt pendant son BTS SIO SLAM.">
@@ -20,11 +21,13 @@ import { REALISATIONS } from "../../data/realisations";
           <div class="card-grid">
             {REALISATIONS.map((item) => {
               const Tag = item.href ? "a" : "div";
+              const internal = item.href?.startsWith("/") ?? false;
+              const external = !!item.href && !internal;
               return (
                 <Tag
-                  href={item.href}
-                  target={item.href ? "_blank" : undefined}
-                  rel={item.href ? "noopener noreferrer" : undefined}
+                  href={internal ? withBase(item.href!) : item.href}
+                  target={external ? "_blank" : undefined}
+                  rel={external ? "noopener noreferrer" : undefined}
                   class="link-card"
                 >
                   {item.tags && item.tags.length > 0 && (
@@ -35,8 +38,9 @@ import { REALISATIONS } from "../../data/realisations";
                     </div>
                   )}
                   <h3>{item.title}</h3>
+                  {item.date && <span class="card-date">{item.date}</span>}
                   <span class="card-summary">{item.description}</span>
-                  {item.href && <span class="card-cta">Voir le projet ↗</span>}
+                  {item.href && <span class="card-cta">{internal ? "Voir la fiche →" : "Voir le projet ↗"}</span>}
                 </Tag>
               );
             })}

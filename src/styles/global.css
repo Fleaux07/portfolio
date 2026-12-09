@@ -348,7 +348,7 @@ ul {
   color: var(--accent-light);
 }
 
-/* Cards génériques (ex. liste de stages) */
+/* Cards génériques (ex. liste de réalisations) */
 .card-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));

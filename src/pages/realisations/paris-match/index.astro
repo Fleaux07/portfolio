@@ -8,7 +8,7 @@ import { withBase } from "../../../lib/url";
 <Layout title="Stage — Paris Match" description="Contexte, environnement technologique et missions du stage effectué chez Paris Match.">
   <section class="section">
     <div class="container">
-      <a href={withBase("/stages")} class="breadcrumb">← Retour aux stages</a>
+      <a href={withBase("/realisations")} class="breadcrumb">← Retour aux réalisations</a>
       <div class="page-header">
         <span class="section-label mono">Stages</span>
         <h2>Stage — Paris Match</h2>
@@ -116,7 +116,7 @@ import { withBase } from "../../../lib/url";
       <div class="card-grid">
         {
           ACTIVITIES.map((activity) => (
-            <a href={withBase(`/stages/paris-match/${activity.slug}`)} class="link-card activity-card">
+            <a href={withBase(`/realisations/paris-match/${activity.slug}`)} class="link-card activity-card">
               <span class="icon-frame">
                 <CodeIcon />
               </span>

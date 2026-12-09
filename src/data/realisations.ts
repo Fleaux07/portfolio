@@ -4,6 +4,16 @@ export interface Realisation {
   description: string;
   tags?: string[];
   href?: string;
+  date?: string;
 }
 
-export const REALISATIONS: Realisation[] = [];
+export const REALISATIONS: Realisation[] = [
+  {
+    slug: "paris-match",
+    title: "Stage — Paris Match",
+    description: "Contexte, environnement technologique et missions réalisées pendant le stage chez Paris Match.",
+    tags: ["Stage"],
+    href: "/realisations/paris-match",
+    date: "Mai – Juin 2026",
+  },
+];
